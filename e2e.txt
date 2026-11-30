@@ -1,0 +1,113 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+llama_context: n_ctx_seq (8192) < n_ctx_train (40960) -- the full capacity of the model will not be utilized
+system: {'app': 'verbatim', 'version': '2026.11.23-4', 'pid': 3494, 'local': False, 'os': 'linux', 'device': 'cpu', 'gpu': None, 'note': '', 'ready': True, 'mock': False, 'loaded': None}
+{
+ "id": "6322dda300",
+ "status": "done",
+ "progress": 1.0,
+ "duration": 35.15,
+ "language": "zh",
+ "error": null,
+ "warning": null,
+ "rev": 1,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "text": "大家好，今天的工作方主要講聽聽各位罪工員宰餐的想法。",
+   "speaker": 0
+  },
+  {
+   "start": 8.0,
+   "end": 12.0,
+   "text": "我覺得高價調價的燈臺按鈕晚上都會怕。",
+   "speaker": 1
+  },
+  {
+   "start": 12.0,
+   "end": 18.0,
+   "text": "賴姐那照明是第一個議題，他有其他意見嗎？",
+   "speaker": 0
+  },
+  {
+   "start": 18.0,
+   "end": 23.0,
+   "text": "很多想帶希望多一點有責任的座椅可以坐下來休息。",
+   "speaker": 2
+  },
+  {
+   "start": 23.0,
+   "end": 28.0,
+   "text": "另外自己設計的很快，最好把補刀和車道分開。",
+   "speaker": 1
+  },
+  {
+   "start": 28.0,
+   "end": 31.2,
+   "text": "保護我們把這些意見寄下來",
+   "speaker": 0
+  },
+  {
+   "start": 31.2,
+   "end": 34.4,
+   "text": "來源下一輪再討論CASE",
+   "speaker": 0
+  }
+ ],
+ "full": true,
+ "ahead": 0
+}
+diag: {"version": "2026.11.23-4", "python": "3.11.15", "device": "cpu", "gpu": null, "note": "", "model": "small", "speaker_model": "ok", "packages": {"faster-whisper": "1.2.1", "ctranslate2": "4.9.0", "sherpa-onnx": "2.0.2", "nvidia-cublas-cu12": "12.9.3.13", "nvidia-cudnn-cu12": "9.28.1.4", "numpy": "2.4.6"}, "errors": [], "log_tail": []}
+proofread: {
+ "status": "done",
+ "done": 7,
+ "total": 7,
+ "error": null,
+ "result": [
+  {
+   "text": "大家好，今天的工作方主要講聽聽各位罪工員宰餐的想法。",
+   "para": false,
+   "changed": false
+  },
+  {
+   "text": "我覺得高價調價的燈臺按鈕晚上都會怕。",
+   "para": false,
+   "changed": false
+  },
+  {
+   "text": "賴姐那照明是第一個議題，他有其他意見嗎？",
+   "para": false,
+   "changed": false
+  },
+  {
+   "text": "很多想帶希望多一點有責任的座椅可以坐下來休息。",
+   "para": false,
+   "changed": false
+  },
+  {
+   "text": "另外自己設計的很快，最好把補刀和車道分開。",
+   "para": false,
+   "changed": false
+  },
+  {
+   "text": "保護我們把這些意見寄下來。",
+   "para": false,
+   "changed": true
+  },
+  {
+   "text": "來源下一輪再討論CASE.",
+   "para": false,
+   "changed": true
+  }
+ ]
+}
+✅ 完成
+✅ 沒有警告
+✅ 有逐字稿
+✅ 繁體輸出
+✅ 內容大致正確
+✅ 沒有「壹」
+✅ 講者人數
+✅ 校對完成
+✅ 校對沒有掉句
+✅ 校對後仍是繁體
